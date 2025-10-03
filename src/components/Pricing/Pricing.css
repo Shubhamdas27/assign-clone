@@ -1,0 +1,122 @@
+.pricing-section {
+  background: #f8f9fa;
+  padding: 80px 0;
+}
+
+.pricing-banner {
+  background: linear-gradient(135deg, #0c5449 0%, #0a4037 100%);
+  color: #ffffff;
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.pricing-details {
+  margin-bottom: 15px;
+}
+
+.price-original {
+  text-decoration: line-through;
+  font-size: 18px;
+  opacity: 0.7;
+  margin-right: 15px;
+}
+
+.price-discounted {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.pricing-subtext {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+.pricing-actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn-enroll {
+  background: #ff7a59 !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 30px;
+  border-radius: 8px;
+}
+
+.btn-enroll:hover {
+  background: #ff6542 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 122, 89, 0.4);
+}
+
+.btn-scholarship {
+  background: transparent !important;
+  border: 2px solid #ffffff !important;
+  color: #ffffff !important;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 30px;
+  border-radius: 8px;
+}
+
+.btn-scholarship:hover {
+  background: #ffffff !important;
+  color: #0c5449 !important;
+}
+
+.pricing-info-box h5 {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  opacity: 0.8;
+}
+
+.info-highlight {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .pricing-section {
+    padding: 60px 0;
+  }
+
+  .pricing-banner {
+    padding: 30px 20px;
+  }
+
+  .pricing-title {
+    font-size: 24px;
+  }
+
+  .price-discounted {
+    font-size: 24px;
+  }
+
+  .pricing-actions {
+    flex-direction: column;
+  }
+
+  .btn-enroll,
+  .btn-scholarship {
+    width: 100%;
+  }
+
+  .pricing-info-box {
+    margin-top: 30px;
+    text-align: left !important;
+  }
+}

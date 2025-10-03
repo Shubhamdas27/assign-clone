@@ -1,0 +1,86 @@
+.upcoming-batches-section {
+  background: #ffffff;
+  padding: 80px 0;
+}
+
+.batch-card {
+  background: #ffffff;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 35px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.batch-card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.batch-type {
+  color: #0c5449;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.batch-price {
+  margin-bottom: 25px;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #999999;
+  font-size: 16px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.discounted-price {
+  color: #2c3e50;
+  font-size: 22px;
+  font-weight: 700;
+  display: block;
+}
+
+.batch-info {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.batch-date {
+  font-size: 16px;
+  color: #0c5449;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.btn-batch-apply {
+  background: #ff7a59 !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 40px;
+  border-radius: 8px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.btn-batch-apply:hover {
+  background: #ff6542 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 122, 89, 0.4);
+}
+
+@media (max-width: 768px) {
+  .upcoming-batches-section {
+    padding: 60px 0;
+  }
+
+  .batch-card {
+    padding: 25px;
+  }
+}

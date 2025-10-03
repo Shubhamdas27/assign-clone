@@ -1,0 +1,33 @@
+.accreditation-section {
+  background: #ffffff;
+  padding: 80px 0;
+}
+
+.accreditation-item img {
+  max-width: 150px;
+  height: auto;
+  margin-bottom: 15px;
+  filter: grayscale(50%);
+  transition: all 0.3s ease;
+}
+
+.accreditation-item:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+
+.accred-subtitle {
+  font-size: 14px;
+  color: #666666;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .accreditation-section {
+    padding: 60px 0;
+  }
+
+  .accreditation-item img {
+    max-width: 120px;
+  }
+}

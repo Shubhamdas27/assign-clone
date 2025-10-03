@@ -1,0 +1,120 @@
+.trainers-section {
+  background: #0c5449;
+  padding: 60px 0;
+}
+
+.trainers-carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 20px 0;
+  scroll-behavior: smooth;
+  justify-content: center;
+}
+
+.trainer-card {
+  background: transparent;
+  border-radius: 12px;
+  padding: 0;
+  min-width: 250px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.trainer-card:hover {
+  transform: translateY(-5px);
+}
+
+.trainer-image-wrapper {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.trainer-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+}
+
+.company-logo {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333333;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.company-name {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.trainer-info {
+  color: #ffffff;
+}
+
+.trainer-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  line-height: 1.2;
+}
+
+.trainer-role {
+  font-size: 14px;
+  opacity: 0.9;
+  margin: 0;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .trainers-section {
+    padding: 40px 0;
+  }
+
+  .trainer-card {
+    min-width: 200px;
+  }
+
+  .trainer-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  .trainer-name {
+    font-size: 14px;
+  }
+
+  .trainer-role {
+    font-size: 12px;
+  }
+
+  .company-logo {
+    font-size: 11px;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .trainers-carousel {
+    gap: 15px;
+  }
+
+  .trainer-card {
+    min-width: 180px;
+  }
+
+  .trainer-image {
+    width: 130px;
+    height: 130px;
+  }
+}

@@ -1,0 +1,146 @@
+.footer-section {
+  background: #0c5449;
+  color: #ffffff;
+  padding: 60px 0 30px;
+}
+
+.footer-brand .footer-text {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+.footer-social h5 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  background: #ff7a59;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.footer-links h5 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #ff7a59;
+  padding-left: 5px;
+}
+
+.footer-app h5 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-app .footer-text {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.app-btn {
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.app-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+.app-btn img {
+  height: 45px;
+  width: auto;
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.2);
+  margin: 40px 0 25px;
+}
+
+.footer-bottom {
+  padding-top: 20px;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #ff7a59;
+}
+
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 40px 0 20px;
+  }
+
+  .footer-links,
+  .footer-app {
+    margin-top: 30px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    text-align: center !important;
+  }
+
+  .footer-link {
+    display: block;
+    margin-bottom: 10px;
+  }
+}

@@ -1,0 +1,196 @@
+.collaboration-section {
+  background: #0c5449;
+  padding: 40px 0;
+}
+
+.collaboration-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.company-logos-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.company-logo-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.company-logo {
+  height: 40px;
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+  transition: all 0.3s ease;
+}
+
+.company-logo:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.collaboration-stats {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.assured-text {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.stat-number {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+/* Enhanced Mobile Responsiveness */
+@media (max-width: 1200px) {
+  .company-logos-container {
+    gap: 50px;
+  }
+
+  .collaboration-title {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 992px) {
+  .collaboration-section {
+    padding: 35px 0;
+  }
+
+  .company-logos-container {
+    gap: 40px;
+  }
+
+  .company-logo {
+    height: 35px;
+    max-width: 130px;
+  }
+
+  .collaboration-stats {
+    margin-top: 35px;
+  }
+}
+
+@media (max-width: 768px) {
+  .collaboration-section {
+    padding: 30px 0;
+  }
+
+  .collaboration-title {
+    font-size: 16px;
+    margin-bottom: 25px;
+  }
+
+  .company-logos-container {
+    gap: 30px;
+  }
+
+  .company-logo {
+    height: 30px;
+    max-width: 120px;
+  }
+
+  .collaboration-stats {
+    margin-top: 30px;
+  }
+
+  .assured-text {
+    font-size: 14px;
+  }
+
+  .stat-number {
+    font-size: 24px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .collaboration-section {
+    padding: 25px 0;
+  }
+
+  .collaboration-title {
+    font-size: 14px;
+    margin-bottom: 20px;
+    padding: 0 10px;
+  }
+
+  .company-logos-container {
+    gap: 20px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .company-logo {
+    height: 28px;
+    max-width: 100px;
+  }
+
+  .collaboration-stats {
+    margin-top: 25px;
+  }
+
+  .assured-text {
+    font-size: 13px;
+  }
+
+  .stat-number {
+    font-size: 22px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 375px) {
+  .collaboration-title {
+    font-size: 13px;
+  }
+
+  .company-logo {
+    height: 25px;
+  }
+
+  .stat-number {
+    font-size: 20px;
+  }
+}

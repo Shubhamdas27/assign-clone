@@ -1,0 +1,165 @@
+.success-stories-section {
+  background: #0c5449;
+  padding: 60px 0;
+}
+
+.success-carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 20px 0;
+  scroll-behavior: smooth;
+  justify-content: center;
+}
+
+.success-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  min-width: 300px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.success-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.success-image-wrapper {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.success-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0c5449;
+}
+
+.success-info {
+  color: #2c3e50;
+}
+
+.success-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333333;
+}
+
+.company-logo-badge {
+  margin-bottom: 10px;
+}
+
+.company-name {
+  background: #f0f0f0;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #666666;
+  display: inline-block;
+}
+
+.success-date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #888888;
+  margin-bottom: 15px;
+}
+
+.date-icon {
+  font-size: 12px;
+}
+
+.success-transition {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 11px;
+  flex-wrap: wrap;
+}
+
+.transition-role {
+  background: #f8f9fa;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #555555;
+  flex: 1;
+  min-width: 80px;
+}
+
+.from-role {
+  text-align: right;
+}
+
+.to-role {
+  text-align: left;
+}
+
+.transition-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ff7a59;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.arrow-icon {
+  transform: rotate(0deg);
+}
+
+@media (max-width: 768px) {
+  .success-stories-section {
+    padding: 40px 0;
+  }
+
+  .success-card {
+    min-width: 260px;
+    padding: 15px;
+  }
+
+  .success-image {
+    width: 70px;
+    height: 70px;
+  }
+
+  .success-name {
+    font-size: 14px;
+  }
+
+  .transition-role {
+    font-size: 10px;
+    padding: 5px 8px;
+  }
+
+  .transition-arrow {
+    width: 20px;
+    height: 20px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .success-carousel {
+    gap: 15px;
+  }
+
+  .success-card {
+    min-width: 240px;
+  }
+}

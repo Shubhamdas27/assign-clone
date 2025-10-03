@@ -1,0 +1,230 @@
+.navbar-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+}
+
+/* Logo Header Section */
+.logo-header {
+  background: #ffffff;
+  padding: 12px 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.navbar-logo {
+  height: 40px;
+  width: auto;
+}
+
+/* Navigation Section */
+.custom-navbar {
+  background-color: #0c5449 !important;
+  height: 50px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.custom-navbar .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.custom-navbar .navbar-collapse {
+  flex-grow: 0;
+}
+
+.nav-link-custom {
+  font-size: 13px;
+  font-weight: 500;
+  color: #ffffff !important;
+  margin: 0 12px;
+  padding: 15px 8px !important;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.nav-link-custom:hover {
+  color: #ff7a59 !important;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-toggler {
+  border: 2px solid #ffffff !important;
+  padding: 4px 8px;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* Enhanced Mobile Responsiveness */
+@media (max-width: 992px) {
+  .logo-header {
+    padding: 10px 0;
+  }
+
+  .navbar-logo {
+    height: 35px;
+  }
+
+  .custom-navbar {
+    height: auto;
+    min-height: 50px;
+  }
+
+  .nav-link-custom {
+    font-size: 12px;
+    margin: 0 8px;
+    padding: 12px 6px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo-header {
+    padding: 8px 0;
+  }
+
+  .navbar-logo {
+    height: 32px;
+  }
+
+  .custom-navbar {
+    height: auto;
+  }
+
+  .custom-navbar .navbar-collapse {
+    background: #0c5449;
+    margin-top: 10px;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  .navbar-nav {
+    text-align: center;
+    width: 100%;
+  }
+
+  .nav-link-custom {
+    font-size: 14px;
+    margin: 0;
+    padding: 12px 20px !important;
+    width: 100%;
+    text-align: center;
+    display: block;
+    border-radius: 6px;
+    margin-bottom: 5px;
+  }
+
+  .nav-link-custom:hover {
+    background: rgba(255, 255, 255, 0.15);
+  }
+}
+
+@media (max-width: 576px) {
+  .logo-header {
+    padding: 6px 0;
+  }
+
+  .navbar-logo {
+    height: 28px;
+  }
+
+  .nav-link-custom {
+    font-size: 13px;
+    padding: 10px 15px !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .navbar-logo {
+    height: 25px;
+  }
+
+  .nav-link-custom {
+    font-size: 12px;
+  }
+}
+
+.nav-link-custom:hover {
+  color: #ff7a59 !important;
+}
+
+.nav-link-custom:hover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #ff7a59;
+}
+
+/* Mobile Styles */
+@media (max-width: 991px) {
+  .logo-header {
+    padding: 10px 0;
+  }
+
+  .navbar-logo {
+    height: 40px;
+  }
+
+  .custom-navbar {
+    height: auto;
+    min-height: 60px;
+  }
+
+  .nav-link-custom {
+    margin: 0;
+    padding: 12px 15px;
+    color: #ffffff !important;
+    text-align: center;
+  }
+
+  .nav-link-custom:hover {
+    color: #ff7a59 !important;
+    background: rgba(255, 122, 89, 0.1);
+  }
+
+  .nav-link-custom:hover::after {
+    display: none;
+  }
+
+  .navbar-collapse {
+    background: #0c5449;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* Hamburger Icon Styling */
+.custom-navbar .navbar-toggler {
+  border: none;
+  padding: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+}
+
+.custom-navbar .navbar-toggler:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+.custom-navbar .navbar-toggler-icon {
+  width: 24px;
+  height: 24px;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}

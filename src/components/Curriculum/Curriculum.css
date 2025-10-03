@@ -1,0 +1,191 @@
+.curriculum-section {
+  background: #ffffff;
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  color: #666666;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.curriculum-accordion .accordion-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.curriculum-accordion .accordion-button {
+  background: #f8f9fa;
+  color: #333333;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 20px 25px;
+  border: none;
+  box-shadow: none;
+}
+
+.curriculum-accordion .accordion-button:not(.collapsed) {
+  background: #ffffff;
+  color: #333333;
+  box-shadow: none;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.curriculum-accordion .accordion-button:focus {
+  box-shadow: none;
+  border: none;
+}
+
+.accordion-header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-right: 20px;
+}
+
+.module-title {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.module-meta {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.module-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+.orange-badge {
+  background: #ffe8e0;
+  color: #ff7a59;
+}
+
+.green-badge {
+  background: #d4f4dd;
+  color: #0c5449;
+}
+
+.badge-icon {
+  font-size: 8px;
+}
+
+.curriculum-accordion .accordion-body {
+  padding: 25px;
+  background: #ffffff;
+}
+
+.curriculum-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.curriculum-list li {
+  padding: 10px 0;
+  color: #555555;
+  font-size: 15px;
+  border-bottom: 1px solid #f0f0f0;
+  line-height: 1.6;
+}
+
+.curriculum-list li:last-child {
+  border-bottom: none;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .curriculum-section {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 32px;
+  }
+
+  .section-subtitle {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+
+  .curriculum-accordion .accordion-button {
+    font-size: 15px;
+    padding: 18px 20px;
+  }
+
+  .accordion-header-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .module-meta {
+    gap: 10px;
+  }
+
+  .module-badge {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+
+  .curriculum-accordion .accordion-body {
+    padding: 20px;
+  }
+
+  .curriculum-list li {
+    font-size: 14px;
+    padding: 8px 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-title {
+    font-size: 28px;
+  }
+
+  .section-subtitle {
+    font-size: 15px;
+  }
+
+  .curriculum-accordion .accordion-button {
+    font-size: 14px;
+    padding: 15px 18px;
+  }
+
+  .module-title {
+    font-size: 14px;
+  }
+
+  .module-badge {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+
+  .curriculum-list li {
+    font-size: 13px;
+  }
+}

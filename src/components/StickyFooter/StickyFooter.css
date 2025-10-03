@@ -1,0 +1,169 @@
+.sticky-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(212, 244, 221, 0.95) 0%,
+    rgba(232, 249, 237, 0.98) 100%
+  );
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  padding: 15px 0;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  transform: translateY(100%);
+  transition: transform 0.4s ease-in-out;
+}
+
+.sticky-footer.visible {
+  transform: translateY(0);
+}
+
+.sticky-footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sticky-footer-left {
+  flex: 1;
+}
+
+.sticky-footer-center {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.sticky-footer-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Enhanced Mobile Responsiveness for Sticky Footer */
+@media (max-width: 992px) {
+  .sticky-footer {
+    padding: 12px 0;
+  }
+
+  .sticky-footer-content {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sticky-footer {
+    padding: 10px 0;
+  }
+
+  .sticky-footer-content {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .sticky-footer-left,
+  .sticky-footer-right {
+    flex: none;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .sticky-footer-center {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .sticky-footer {
+    padding: 8px 0;
+  }
+}
+
+@media (max-width: 375px) {
+  .sticky-footer {
+    padding: 6px 0;
+  }
+}
+
+.btn-download-brochure {
+  background: #2c3e50 !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 40px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(44, 62, 80, 0.3);
+}
+
+.btn-download-brochure:hover {
+  background: #1a252f !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(44, 62, 80, 0.4);
+}
+
+.btn-help {
+  background: #0c5449 !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-help:hover {
+  background: #094a3f !important;
+  transform: scale(1.05);
+}
+
+.help-icon {
+  font-size: 18px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .sticky-footer {
+    padding: 12px 0;
+  }
+
+  .sticky-footer-content {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .sticky-footer-left,
+  .sticky-footer-right {
+    display: none;
+  }
+
+  .sticky-footer-center {
+    width: 100%;
+  }
+
+  .btn-download-brochure {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 991px) {
+  .sticky-footer-left {
+    display: none;
+  }
+
+  .sticky-footer-center {
+    flex: 1;
+    justify-content: center;
+  }
+}

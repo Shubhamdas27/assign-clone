@@ -1,0 +1,83 @@
+.portfolio-section {
+  background: #ffffff;
+  padding: 80px 0;
+}
+
+.portfolio-carousel {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  padding: 20px 0;
+  scroll-behavior: smooth;
+}
+
+.portfolio-card {
+  min-width: 350px;
+  height: 250px;
+  border-radius: 12px;
+  padding: 30px;
+  position: relative;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio-badge {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 5px 15px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.portfolio-content {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  right: 30px;
+}
+
+.portfolio-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.portfolio-student {
+  font-size: 14px;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.portfolio-corner-fold {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60px;
+  height: 60px;
+  background: rgba(0, 0, 0, 0.1);
+  clip-path: polygon(100% 0, 0 0, 100% 100%);
+}
+
+@media (max-width: 768px) {
+  .portfolio-section {
+    padding: 60px 0;
+  }
+
+  .portfolio-card {
+    min-width: 300px;
+    height: 220px;
+    padding: 25px;
+  }
+
+  .portfolio-title {
+    font-size: 24px;
+  }
+}

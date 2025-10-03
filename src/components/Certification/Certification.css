@@ -1,0 +1,291 @@
+.certification-section {
+  background: #f8f9fa;
+  padding: 80px 0;
+}
+
+.certificate-display {
+  display: flex;
+  justify-content: center;
+}
+
+.certificate-frame {
+  background: #ffffff;
+  border: 8px solid #0c5449;
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 650px;
+  width: 100%;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+}
+
+.certificate-header {
+  margin-bottom: 20px;
+}
+
+.mycaptain-logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.orange-icon {
+  font-size: 32px;
+  color: #ff7a59;
+}
+
+.mycaptain-text {
+  font-size: 48px;
+  font-weight: 700;
+  color: #333333;
+  font-family: Arial, sans-serif;
+}
+
+.by-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1;
+}
+
+.by {
+  font-size: 12px;
+  color: #ff7a59;
+  font-weight: 400;
+}
+
+.mycaptain-small {
+  font-size: 14px;
+  color: #ff7a59;
+  font-weight: 600;
+}
+
+.imarticus-branding {
+  margin-bottom: 30px;
+}
+
+.imarticus-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0c5449;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.divider-line {
+  width: 300px;
+  height: 2px;
+  background: #0c5449;
+  margin: 0 auto;
+}
+
+.certificate-title {
+  font-size: 32px;
+  font-weight: 400;
+  color: #4a5568;
+  margin: 30px 0 25px 0;
+  font-family: serif;
+}
+
+.certificate-name {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0c5449;
+  margin-bottom: 15px;
+  font-family: serif;
+}
+
+.certificate-text {
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.certificate-program {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 40px;
+}
+
+.certificate-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 25px;
+  padding: 0 20px;
+}
+
+.certificate-seal {
+  flex: 0 0 auto;
+}
+
+.medal-icon {
+  font-size: 50px;
+}
+
+.certificate-signatures {
+  display: flex;
+  gap: 60px;
+  flex: 1;
+  justify-content: center;
+}
+
+.signature-line {
+  width: 80px;
+  height: 1px;
+  background: #333333;
+  margin-top: 20px;
+}
+
+.certificate-bottom-bar {
+  background: #0c5449;
+  color: #ffffff;
+  padding: 12px;
+  margin: -40px -40px -40px -40px;
+  border-radius: 0 0 12px 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .certification-section {
+    padding: 60px 0;
+  }
+
+  .certificate-frame {
+    padding: 25px;
+    border-width: 6px;
+  }
+
+  .mycaptain-text {
+    font-size: 36px;
+  }
+
+  .certificate-title {
+    font-size: 24px;
+  }
+
+  .certificate-name {
+    font-size: 24px;
+  }
+
+  .certificate-program {
+    font-size: 16px;
+  }
+
+  .imarticus-title {
+    font-size: 16px;
+  }
+
+  .divider-line {
+    width: 200px;
+  }
+
+  .certificate-signatures {
+    gap: 40px;
+  }
+
+  .certificate-bottom-bar {
+    margin: -25px -25px -25px -25px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .certificate-frame {
+    padding: 20px;
+    border-width: 4px;
+  }
+
+  .mycaptain-text {
+    font-size: 28px;
+  }
+
+  .certificate-title {
+    font-size: 20px;
+  }
+
+  .certificate-name {
+    font-size: 20px;
+  }
+
+  .certificate-program {
+    font-size: 14px;
+  }
+
+  .imarticus-title {
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .divider-line {
+    width: 150px;
+  }
+
+  .certificate-footer {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .certificate-signatures {
+    gap: 30px;
+  }
+
+  .medal-icon {
+    font-size: 40px;
+  }
+}
+
+.signature-line {
+  width: 120px;
+  border-bottom: 2px solid #333333;
+  padding-top: 10px;
+}
+
+.certificate-bottom-bar {
+  background: #0c5449;
+  color: #ffffff;
+  padding: 12px;
+  margin: -50px -50px -50px -50px;
+  border-radius: 0 0 5px 5px;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .certification-section {
+    padding: 60px 0;
+  }
+
+  .certificate-frame {
+    padding: 30px 20px;
+  }
+
+  .certificate-title {
+    font-size: 24px;
+  }
+
+  .certificate-name {
+    font-size: 22px;
+  }
+
+  .certificate-program {
+    font-size: 18px;
+  }
+
+  .certificate-bottom-bar {
+    font-size: 12px;
+    padding: 10px;
+    margin: -30px -20px -30px -20px;
+  }
+}
